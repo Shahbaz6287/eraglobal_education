@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Eraglobal</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/logo-era.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Poppins, sans-serif;
+    }
+
+    .course-title {
+      background: #0A4FA3;
+      color: #fff;
+      padding: 10px;
+      border-radius: 6px;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .course-btn {
+      border-radius: 30px;
+      font-size: 14px;
+      padding: 8px;
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div
+      class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-end">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Desktop Logo -->
+        <img src="assets/img/logo-era.png" alt="Eraglobal Logo" class="logo-desktop">
+
+        <!-- Mobile Logo -->
+        <img src="assets/img/small-logo.png" alt="Eraglobal Logo" class="logo-mobile">
+      </a>
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown"><a href="courses.html"><span>Courses</span><i
+                class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="course.html">Technical</a></li>
+              <li><a href="course.html">ParaMedical</a></li>
+              <li><a href="course.html">Under Gradution</a></li>
+              <li><a href="course.html">Post Graduation</a></li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+          </li>
+          <li><a href="university.html">University</a></li>
+          <li class="dropdown"><a href="registration.html"><span>Our Registration</span><i
+                class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="student.html">Student Enrollment</a></li>
+              <li><a href="frenchise.html">Franchise Partnership</a></li>
+              <li><a href="coordinate.html">Coordinator Onboarding</a></li>
+              <li><a href="placement.html">Placement Sign-Up</a></li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+
+          <li class="dropdown"><a href="#"><span>More Pages</span> <i
+                class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="frenchise.html">Our Frenchise Patner</a></li>
+              <li><a href="developer.html">Our developer</a></li>
+            </ul>
+          </li>
+          </li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+
+  <body>
+
+
+    <!-- ================= COURSES SECTION ================= -->
+    <div class="container my-5">
+
+      <h4 class="course-title" id="technical">TECHNICAL COURSES</h4>
+      <div class="row g-2 mb-4" id="techCourses"></div>
+
+      <h4 class="course-title" id="paramedical">PARAMEDICAL COURSES</h4>
+      <div class="row g-2 mb-4" id="paraCourses"></div>
+
+      <h4 class="course-title" id="management">MANAGEMENT COURSES</h4>
+      <div class="row g-2 mb-4" id="mgmtCourses"></div>
+
+      <h4 class="course-title" id="diplomaCourse">DIPLOMA COURSES</h4>
+      <div class="row g-2 mb-4" id="diplomaCourses"></div>
+
+
+    </div>
+
+    <!-- ================= MODAL ================= -->
+    <div class="modal fade" id="courseModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+          <div class="modal-header">
+            <h5 class="modal-title" id="cTitle"></h5>
+            <button class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+
+          <div class="modal-body">
+            <p id="cDesc" class="text-muted"></p>
+
+            <p><strong>Duration:</strong> <span id="cDuration"></span></p>
+            <p><strong>Eligibility:</strong> <span id="cEligibility"></span></p>
+          </div>
+
+          <div class="modal-footer">
+            <a id="applyBtn" href="#" target="_blank" class="btn btn-primary w-100">
+              Apply Now
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <footer id="footer" class="footer position-relative light-background">
+
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">Eraglobal</span>
+            </a>
+            <div class="footer-contact pt-3">
+              <p>Capital Galleria Mall Manu Marg </p>
+              <p>Alwar Rajsthan 301001</p>
+              <p class="mt-3"><strong>Phone:</strong> <span>+91 6367870800</span></p>
+              <p><strong>Email:</strong> <span>eraglobaleducation@gmail.com</span></p>
+            </div>
+            <div class="social-links d-flex mt-4">
+              <a href="https://youtu.be/Guvu6Hmdax4"><i class="bi bi-youtube"></i></a>
+              <a href="https://www.facebook.com/share/p/1BxDwMhq2W/"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com/eraglobal_education?igsh=MW5oYXZhZnV3OHR2Yg=="><i
+                  class="bi bi-instagram"></i></a>
+              <a href="www.linkedin.com/in/eraglobal-education-5a60533a3"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="service.html">Services</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="course.html">Courses</a></li>
+
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="#">Student Enrollment</a></li>
+              <li><a href="#">Franchise Partnership</a></li>
+              <li><a href="#">Coordinator Onboarding</a></li>
+              <li><a href="#">Placement Sign-Up</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Courses</h4>
+            <ul>
+              <li><a href="course.html">Technical</a></li>
+              <li><a href="course.html">ParaMedical</a></li>
+              <li><a href="course.html">Under Graduation</a></li>
+              <li><a href="course.html">Post Graduation</a></li>
+              <li><a href="course.html"> Diploma</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Service Terms & Conditions</h4>
+            <ul>
+              <li><a href="privacy.html">Privacy Ploicy</a></li>
+              <li><a href="term&condition.html">Terms & Conditions</a></li>
+              <li><a href="refund&cancilation.html">Refund & Cancellation</a></li>
+              <li><a href="onlinepymentpolicy.html">Online Payment Policy</a></li>
+              <li><a href="ourdeveloper.html">Our Developer</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="container copyright text-center mt-4">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Eraglobal Education</strong> <span>(Run by -
+            MAA GEETA EDUCATION AND CHAIRITABLE TRUST) || All Rights Reserved
+
+          </span></p>
+        <div class="credits">
+          Meet with Our Developer <a href="developer.html">Click Here</a>
+        </div>
+      </div>
+
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+        class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+
+  </body>
+
+</html>
+
+
+<!-- ================= JS ================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  /* ======= COURSE DATA (yahin sirf data add karna hai) ======= */
+  const courses = {
+    techCourses: [
+      {name: "B.Tech Computer Science", desc: "Programming & Software", duration: "4 Years", eligibility: "12th PCM" },
+      {name: "B.Tech AI", desc: "Artificial Intelligence", duration: "4 Years", eligibility: "12th PCM" },
+      {name: "B.Tech Data Science", desc: "Data analytics, statistics & big data technologies.", duration: "4 Years", eligibility: "12th PCM" },
+      {name: "Civil Engineering", desc: "Construction, infrastructure & structural engineering.", duration: "4 Years", eligibility: "12th PCM" },
+      {name: "Mechanical Engineering", desc: "Design, manufacturing & mechanical systems.", duration: "4 Years", eligibility: "12th PCM" },
+      {name: "Electrical & Electronics Engg", desc: "Power systems, electronics & electrical machines.", duration: "4 Years", eligibility: "12th PCM" },
+      {name: "Aeronautics Engineering", desc: "Aircraft design, maintenance & aviation technology.", duration: "4 Years", eligibility: "12th PCM" },
+      {name: "B.Tech Cyber Security" , desc: "“B.Tech Cyber Security equips students with cutting-edge skills to protect digital systems, networks, and data in today’s cyber-driven world.”", duration: "4 Years", eligibility:"12th PCM"},
+      {name: "B.Tech Bio Technology" , desc: "“B.Tech Biotechnology blends biology with engineering to develop innovative solutions in healthcare, agriculture, and life sciences.”", duration: "4 Years", eligibility: "12th PCM"},
+      {name: "B.Tech Information Technology", desc: "“B.Tech Information Technology focuses on building, managing, and securing modern software systems and IT infrastructure.”", duration: "4 Years", eligibility: "12th PCM"},
+      {name: "B.Tech RF Microwave", desc: "“B.Tech RF & Microwave Engineering focuses on the design and development of high-frequency communication systems used in modern wireless technology.”", duration: "4 Years", eligibility: "12th PCM"},
+      {name: "B.Tech Aerospace ",  desc: "“B.Tech Aerospace Engineering focuses on the design, development, and maintenance of aircraft and space vehicles.”", duration:"4 Years", eligibility: "12th PCM"},
+      {name: "B.Tech Robotics Engineering", desc: "“B.Tech Robotics Engineering focuses on designing intelligent machines that automate and improve modern industries.”", duration:"4 Years", eligibility:"12th PCM"},
+    ],
+
+    paraCourses: [
+      
+      { name: "Pharm D", desc: "Doctor of Pharmacy", duration: "6 Years", eligibility: "12th PCB" },
+      { name: "Pharm D (6 Years)", desc: "Doctor of Pharmacy with clinical & hospital training.", duration: "6 Years", eligibility: "12th PCB" },
+      { name: "BPT (Physiotherapy)", desc: "Physical rehabilitation & physiotherapy sciences.", duration: "4.5 Years", eligibility: "12th PCB" },
+      { name: "B.Sc Nursing", desc: "Professional nursing with hospital exposure.", duration: "4 Years", eligibility: "12th PCB" },
+      { name: "GNM", desc: "General Nursing & Midwifery program.", duration: "3 Years", eligibility: "12th PCB" },
+      { name: "DMLT", desc: "Medical laboratory diagnostic technologies.", duration: "2 Years", eligibility: "12th PCB" },
+      { name: "BMLT", desc: "“BMLT is a vital paramedical course focused on medical testing and accurate disease diagnosis.”", duration:"3 Years", eligibility:"12th PCB"},
+      { name: "B.Sc Optametry", desc: "“B.Sc Optometry prepares students to assess, diagnose, and manage vision and eye-related health problems.”", duration: "3 Years", eligibility:"12th PCB"},
+      { name: "B.Sc Radiology", desc: "B.Sc. Radiology is an undergraduate program focused on medical imaging and diagnostic techniques.", duration: "3 Years", eligibility: "12th PCB"}, 
+      { name: "B.Sc OT + AT", desc: "B.Sc OT + AT is an undergraduate program that trains students to help patients regain independence in daily life through occupational therapy and the use of assistive technologies like prosthetics,", duration: "4 Years", eligibility:"12th PCB"},
+      { name: "B.Sc Cardiology", desc: "The course focuses on cardiac anatomy, physiology, diagnostic techniques, and patient care. Students gain practical training in hospitals and cardiac care units", duration: "3 Years", eligibility: "12th PCB"},
+      { name: "B.Sc Anesthesia" , desc: "B.Sc Anesthesia is an undergraduate program that trains students to assist anesthesiologists in surgical procedures by preparing, monitoring, and managing anesthesia for patients", duration: "3 Years", eligibility: "12th PCB"},
+      { name: "B.Sc Nuro science ", desc: "B.Sc Neuroscience is an undergraduate program that focuses on the study of the nervous system, brain functions, and neurological disorders.", duration:"3 Years", eligibility: "12th PCB"},
+      { name: "B.Sc Renal Dialysis", desc: "B.Sc Renal Dialysis is an undergraduate program that trains students to operate dialysis machines and provide care for patients with kidney disorders", duration:"3 Years", eligibility: "12th PCB"},
+      { name: "B.Sc Forensic Science", desc: "B.Sc Forensic Science is an undergraduate program that focuses on applying science to criminal investigations.", duration:"3 Years", eligibility:"12th PCB"},
+      { name: "B.Sc Medical Micro Biology", desc: "B.Sc Medical Microbiology is an undergraduate program focused on the study of microorganisms that affect human health, such as bacteria, viruses, fungi, and parasites.", duration:"3 Years", eligibility: "12th PCB"},
+      { name: "ANM", desc: "ANM is a diploma-level nursing course focused on basic healthcare, maternal care, and community health services. It trains students to provide primary medical care", duration:"3 Years", eligibility: "12th PCB"},
+      { name: "B.Sc Physician & Dietition", desc: "B.Sc Physician & Dietitian is an undergraduate program that combines clinical medical assistance with nutrition and diet planning. Students are trained to assist doctors in patient care, diagnosis, and treatment,", duration: "3 Years", eligibility: "12th PCB"},
+      { name: "B.Sc Nutrition & Dietition", desc: "B.Sc Nutrition & Dietitian is an undergraduate program focused on food science, human nutrition, and therapeutic diet planning. Students learn how nutrition plays a vital role in health promotion, disease prevention, and recovery.", duration: "3 Years", eligibility: "12th PCB"},
+      { name: "BPH", desc:"BPH is an undergraduate program focused on public health, disease prevention, and health promotion at the community level. Students learn about epidemiology, health policies, healthcare management, nutrition, environmental health, and biostatistics", duration:"3 Years", eligibility:"12th PCB"},
+      { name: "BNYS", desc:"BNYS is a professional undergraduate medical degree focused on natural healing, yoga therapy, and holistic healthcare.", duration:"3 Years", eligibility:"12th PCB"},
+      { name: "GNM + POST B.Sc Nursing ", desc:"This pathway allows students to enter the nursing profession through GNM and later upgrade their qualification with Post B.Sc Nursing,", duration:"3 Years", eligibility:"12th PCB"},
+
+    ],
+
+    mgmtCourses: [
+      { name: "BBA", desc: "Business Administration", duration: "3 Years", eligibility: "12th Any" },
+      { name: "MBA", desc: "Management & Leadership", duration: "2 Years", eligibility: "Graduation" }
+    ],
+
+    diplomaCourses: [
+      { name: "Polytechnic", desc: "Technical diploma for early career opportunities.", duration: "3 Years", eligibility: "10th Pass" },
+      { name: "Fire & Safety", desc: "Industrial & construction safety management.", duration: "1 – 3 Years", eligibility: "10th / 12th" },
+      { name: "Diploma Agriculture", desc: "Modern agriculture & farming techniques.", duration: "2 Years", eligibility: "10th Pass" }
+    ]
+  };
+
+
+
+
+  /* ======= AUTO BUTTON GENERATOR ======= */
+  function renderCourses(sectionId, list) {
+    const box = document.getElementById(sectionId);
+    list.forEach(c => {
+      box.innerHTML += `
+      <div class="col-6 col-md-4 col-lg-3">
+        <button class="btn btn-outline-primary w-100 course-btn"
+        data-bs-toggle="modal"
+        data-bs-target="#courseModal"
+        onclick="openCourse('${c.name}','${c.desc}','${c.duration}','${c.eligibility}')">
+        ${c.name}
+        </button>
+      </div>`;
+    });
+  }
+
+  function openCourse(title, desc, duration, eligibility) {
+    cTitle.innerText = title;
+    cDesc.innerText = desc;
+    cDuration.innerText = duration;
+    cEligibility.innerText = eligibility;
+  }
+
+  /* ======= RENDER ALL ======= */
+  renderCourses("techCourses", courses.techCourses);
+  renderCourses("paraCourses", courses.paraCourses);
+  renderCourses("mgmtCourses", courses.mgmtCourses);
+  renderCourses("diplomaCourses", courses.diplomaCourses);
+
+</script>
+
+<script>
+  function openCourse(title, desc, duration, eligibility) {
+    document.getElementById("cTitle").innerText = title;
+    document.getElementById("cDesc").innerText = desc;
+    document.getElementById("cDuration").innerText = duration;
+    document.getElementById("cEligibility").innerText = eligibility;
+
+    // WhatsApp Apply Link (auto course name ke sath)
+    const msg = `Hello Eraglobal, I want to apply for ${title}`;
+    document.getElementById("applyBtn").href =
+      "https://wa.me/916367870800?text=" + encodeURIComponent(msg);
+  }
+</script>
+
+
+</body>
+
+</html>
